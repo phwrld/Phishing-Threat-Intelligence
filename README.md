@@ -62,6 +62,7 @@ The objective is to analyze the campaign, understand its attack vector, identify
 ```text
 Phishing-Threat-Intelligence/
 │
+├── README.md
 ├── campaign-overview.md
 ├── analysis.md
 ├── ioc-enrichment.md
